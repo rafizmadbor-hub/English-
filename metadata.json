@@ -1,0 +1,6 @@
+{
+  "name": "LinguistAI",
+  "description": "A friendly AI English teacher and speaking partner that helps you improve fluency, grammar, and vocabulary through interactive conversation.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["AI Language Tutoring", "Voice Conversation", "Grammar Correction"]
+}
